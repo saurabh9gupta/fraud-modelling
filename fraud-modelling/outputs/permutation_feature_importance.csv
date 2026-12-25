@@ -1,0 +1,10 @@
+feature,random_forest_importance,random_forest_std,xgboost_importance,xgboost_std
+log_amount,0.2256,0.0106,0.043,0.002
+amount,0.2079,0.0084,0.2577,0.0045
+type_CASH_OUT,0.1673,0.0106,0.1463,0.0035
+hour_cos,0.1376,0.0045,0.193,0.0017
+hour_sin,0.1215,0.0086,0.1798,0.0047
+type_PAYMENT,0.095,0.0053,0.1321,0.0076
+type_TRANSFER,0.0846,0.0009,0.0434,0.0023
+type_CASH_IN,0.0749,0.0147,0.0872,0.0155
+type_DEBIT,-0.0008,0.0008,-0.0003,0.0004

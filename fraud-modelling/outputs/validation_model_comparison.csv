@@ -1,0 +1,4 @@
+model,accuracy_pct,precision_pct,recall_pct,f1_pct,roc_auc,pr_auc_average_precision,balanced_accuracy_pct,fraud_detected,fraud_missed,false_alerts,total_alerts,alert_rate_pct
+Logistic Regression,79.1831,2.8767,90.3351,5.5759,0.9245,0.1665,84.7209,1402,150,47334,48736,21.3658
+Random Forest,89.3189,5.1827,84.9871,9.7696,0.9499,0.4038,87.1678,1319,233,24131,25450,11.1572
+XGBoost,87.7871,4.6448,86.7912,8.8178,0.9511,0.391,87.2926,1347,205,27653,29000,12.7136

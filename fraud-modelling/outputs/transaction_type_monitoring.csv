@@ -1,0 +1,6 @@
+transaction_type,transactions,fraud_cases,alerts,fraud_detected,false_alerts,fraud_prevalence_pct,alert_rate_pct,precision_pct,recall_pct
+CASH_IN,51802,0,0,0,0,0.0,0.0,,
+CASH_OUT,73265,776,6842,571,6271,1.0592,9.3387,8.3455,73.5825
+DEBIT,1746,0,0,0,0,0.0,0.0,,
+PAYMENT,80043,0,0,0,0,0.0,0.0,,
+TRANSFER,21247,776,18608,748,17860,3.6523,87.5794,4.0198,96.3918

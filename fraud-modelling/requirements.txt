@@ -1,0 +1,9 @@
+# Versions observed in the development Google Colab runtime.
+# Runtime images and wheel compatibility may change; test installation in a clean environment.
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+xgboost==3.4.1
+shap==0.54.1
+matplotlib
+scipy

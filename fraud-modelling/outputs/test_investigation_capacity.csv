@@ -1,0 +1,6 @@
+investigation_capacity_pct,alerts,expected_fraud_detected,expected_fraud_missed,expected_false_alerts,precision_pct,recall_pct,f1_pct,score_cutoff,boundary_ties
+0.5,618,503,1151,115,81.392,30.411,44.278,0.973,1
+1.0,1236,662,992,574,53.56,40.024,45.813,0.944,1
+2.0,2472,873,781,1599,35.316,52.781,42.317,0.893,18
+5.0,6179,1107,547,5072,17.916,66.929,28.265,0.756,1
+10.0,12358,1329,325,11029,10.754,80.351,18.969,0.571,18

@@ -1,0 +1,10 @@
+feature,psi,interpretation
+hour_cos,0.2472,Moderate shift
+hour_sin,0.1178,Moderate shift
+type_CASH_OUT,0.0047,Limited shift
+log_amount,0.0024,Limited shift
+amount,0.0024,Limited shift
+type_TRANSFER,0.0013,Limited shift
+type_PAYMENT,0.0008,Limited shift
+type_CASH_IN,0.0003,Limited shift
+type_DEBIT,0.0002,Limited shift

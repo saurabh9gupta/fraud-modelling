@@ -1,0 +1,2 @@
+model,accuracy_pct,precision_pct,recall_pct,f1_pct,roc_auc,pr_auc_average_precision,balanced_accuracy_pct,fraud_detected,fraud_missed,false_alerts,total_alerts,alert_rate_pct,transactions,fraud_cases,fraud_prevalence_pct
+Random Forest,89.0015,9.3724,83.2527,16.8482,0.9473,0.4805,86.1661,1377,277,13315,14692,11.8887,123580,1654,1.3384
